@@ -1,0 +1,12 @@
+kagglehub
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+scikit-learn
+scipy
+scikit-surprise
+nltk
+wordcloud
+ipykernel
